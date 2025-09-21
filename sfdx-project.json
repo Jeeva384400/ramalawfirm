@@ -1,0 +1,22 @@
+{
+  "packageDirectories": [
+    {
+      "versionName": "Slim Version",
+      "versionNumber": "3.0.0.NEXT",
+      "path": "force-app",
+      "default": true,
+      "package": "WHG LawSuite",
+      "versionDescription": ""
+    }
+  ],
+  "name": "Dev Pack Org",
+  "namespace": "whg",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "64.0",
+  "packageAliases": {
+    "WHG LawSuite": "0HoF9000000PAwAKAW",
+    "WHG LawSuite@0.1.0-1": "04tF90000007qCrIAI",
+    "WHG LawSuite@2.0.0-1": "04tF90000007qCwIAI",
+    "WHG LawSuite@3.0.0-1": "04tF90000007qDGIAY"
+  }
+}
